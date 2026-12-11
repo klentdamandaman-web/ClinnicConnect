@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClinicConnect</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand"><span class="logo">+</span> <b>Clinic Connect</b> <span id="where"></span></div>
+  <div id="who" class="hidden"><span id="whoText"></span> <button id="logout" class="plain">Logout</button></div>
+</header>
+<div id="msg" class="msg" role="status"></div>
+
+<main id="login" class="card narrow">
+  <h1>Clinic Connect</h1>
+  <p class="sub">Student Health Records and Clinic Management (Web)</p>
+  <label>Login as
+    <select id="l_role"><option>Patient</option><option>Staff</option></select></label>
+  <label>Username <input id="l_user" autocomplete="username"></label>
+  <label>Password <input id="l_pass" type="password" autocomplete="current-password"></label>
+  <div class="row"><button id="l_go">Login</button> <button id="l_reg" class="plain">Register (Patient)</button></div>
+  <p class="note">Development demo accounts (synthetic data only):<br>staff / staff123 &nbsp;|&nbsp; patient / patient123</p>
+  <div id="regBox" class="hidden">
+    <h3>Register Patient Account</h3>
+    <label>Username <input id="r_user"></label>
+    <label>Password <input id="r_pass" type="password"></label>
+    <div class="row"><button id="r_go">Create account</button> <button id="r_cancel" class="plain">Cancel</button></div>
+  </div>
+</main>
+
+<main id="patient" class="hidden">
+  <nav class="tabs" id="ptabs">
+    <button data-tab="p_med" class="on">Medicine Availability</button>
+    <button data-tab="p_doc">Doctor &amp; Clinic Availability</button>
+    <button data-tab="p_form">Fill Up Form</button>
+    <button data-tab="p_hist">Medical History</button>
+  </nav>
+  <section id="p_med" class="pane"><table id="p_medT"></table>
+    <p class="note">Status comes from the stock count: 0 = Out of Stock, 1-10 = Low Stock.</p></section>
+  <section id="p_doc" class="pane hidden"><p id="p_clinic" class="strong"></p><table id="p_docT"></table>
+    <p class="note">Doctor and clinic status are set by clinic staff; they are not live clinical schedules.</p></section>
+  <section id="p_form" class="pane hidden"><div id="p_formBox"></div></section>
+  <section id="p_hist" class="pane hidden"><div id="p_histBox"></div></section>
+</main>
+
+<main id="staff" class="hidden">
+  <nav class="tabs" id="stabs">
+    <button data-tab="s_queue" class="on">Patient Queue</button>
+    <button data-tab="s_all">All Forms &amp; Search</button>
+    <button data-tab="s_walk">Walk-in Form</button>
+    <button data-tab="s_med">Medicine Inventory</button>
+    <button data-tab="s_doc">Doctors &amp; Clinic</button>
+  </nav>
+  <section id="s_queue" class="pane">
+    <div id="nextBox" class="next"></div>
+    <div class="row">
+      <button id="q_call">Call Next Patient</button>
+      <button id="q_undo" class="plain">Undo Last Call</button>
+      <button id="q_redo" class="plain">Redo Call</button>
+      <span class="sp"></span> Severity:
+      <select id="q_sev"><option>High</option><option>Moderate</option><option>Low</option></select>
+      <button id="q_apply" class="plain">Apply Severity</button>
+      <button id="q_del" class="danger">Delete Selected</button>
+    </div>
+    <h3 class="sec">Walk-in Patients <span id="q_walk_n" class="cnt"></span></h3>
+    <table id="q_walk"></table>
+    <h3 class="sec">Online Patients <span id="q_online_n" class="cnt"></span></h3>
+    <table id="q_online"></table>
+    <p class="note">Position is the place in the single heap queue. Call Next Patient serves position 1, whether the form is a walk-in or an online form.</p>
+    <div id="q_detail" class="detail hidden"></div>
+    <p class="note" id="heapNote"></p>
+  </section>
+  <section id="s_all" class="pane hidden">
+    <div class="row">Search: <input id="a_q" size="22"> in
+      <select id="a_field"><option>All Fields</option><option>Form ID</option><option>Patient Name</option><option>Contact</option><option>Concern / Symptoms</option><option>Severity</option><option>Account</option></select>
+      <button id="a_go">Search</button> <button id="a_clear" class="plain">Clear</button> <span id="a_result" class="strong"></span></div>
+    <table id="a_table"></table>
+    <div class="row"><button id="a_del" class="danger">Delete Selected</button></div>
+  </section>
+  <section id="s_walk" class="pane hidden"><div id="w_formBox"></div></section>
+  <section id="s_med" class="pane hidden">
+    <table id="m_table"></table>
+    <div class="row">Medicine: <input id="m_name" size="22"> Stock: <input id="m_stock" size="6">
+      <button id="m_add">Add Medicine</button> <button id="m_upd" class="plain">Update Stock</button> <button id="m_rem" class="danger">Remove Selected</button></div>
+    <p class="note">Select a row to load it. Status is automatic: 0 = Out of Stock, 1-10 = Low Stock, above = Available.</p>
+  </section>
+  <section id="s_doc" class="pane hidden">
+    <div class="row">Clinic status: <select id="c_status"><option>Open</option><option>Closed</option></select>
+      Hours: <input id="c_hours" size="22"> <button id="c_set">Update Clinic</button></div>
+    <table id="d_table"></table>
+    <div class="row">Name: <input id="d_name" size="14"> Specialty: <input id="d_spec" size="14"> Schedule: <input id="d_sched" size="16">
+      Status: <select id="d_status"><option>Available</option><option>Busy</option><option>On Leave</option></select></div>
+    <div class="row"><button id="d_add">Add Doctor</button> <button id="d_set" class="plain">Set Status of Selected</button> <button id="d_rem" class="danger">Remove Selected</button></div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

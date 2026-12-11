@@ -1,0 +1,61 @@
+Operation,N,MedianNs
+"Form ID lookup - hash table",100,153
+"Form ID lookup - sequential scan (baseline)",100,4365
+"Next patient - heap poll+offer",100,242
+"Next patient - sequential scan (baseline)",100,6152
+"Heap insert (per item, build N)",100,201
+"Queue ordering - heap drain (N polls)",100,24595
+"Dynamic array append (per item)",100,138
+"Name search - hash index",100,694
+"Name search - sequential scan (baseline)",100,112350
+"Index build - hash index (per form)",100,684
+"Form ID lookup - hash table",500,69
+"Form ID lookup - sequential scan (baseline)",500,5274
+"Next patient - heap poll+offer",500,152
+"Next patient - sequential scan (baseline)",500,8091
+"Heap insert (per item, build N)",500,44
+"Queue ordering - heap drain (N polls)",500,88749
+"Dynamic array append (per item)",500,19
+"Name search - hash index",500,386
+"Name search - sequential scan (baseline)",500,1726109
+"Index build - hash index (per form)",500,488
+"Form ID lookup - hash table",1000,46
+"Form ID lookup - sequential scan (baseline)",1000,10839
+"Next patient - heap poll+offer",1000,251
+"Next patient - sequential scan (baseline)",1000,17262
+"Heap insert (per item, build N)",1000,56
+"Queue ordering - heap drain (N polls)",1000,253217
+"Dynamic array append (per item)",1000,23
+"Name search - hash index",1000,250
+"Name search - sequential scan (baseline)",1000,1061321
+"Index build - hash index (per form)",1000,424
+"Form ID lookup - hash table",5000,54
+"Form ID lookup - sequential scan (baseline)",5000,54784
+"Next patient - heap poll+offer",5000,371
+"Next patient - sequential scan (baseline)",5000,94220
+"Heap insert (per item, build N)",5000,74
+"Queue ordering - heap drain (N polls)",5000,1604237
+"Dynamic array append (per item)",5000,28
+"Name search - hash index",5000,365
+"Name search - sequential scan (baseline)",5000,9188400
+"Index build - hash index (per form)",5000,388
+"Form ID lookup - hash table",10000,27
+"Form ID lookup - sequential scan (baseline)",10000,73926
+"Next patient - heap poll+offer",10000,305
+"Next patient - sequential scan (baseline)",10000,202282
+"Heap insert (per item, build N)",10000,75
+"Queue ordering - heap drain (N polls)",10000,3385422
+"Dynamic array append (per item)",10000,29
+"Name search - hash index",10000,344
+"Name search - sequential scan (baseline)",10000,4449607
+"Index build - hash index (per form)",10000,213
+"Form ID lookup - hash table",50000,60
+"Form ID lookup - sequential scan (baseline)",50000,500184
+"Next patient - heap poll+offer",50000,158
+"Next patient - sequential scan (baseline)",50000,1042015
+"Heap insert (per item, build N)",50000,65
+"Queue ordering - heap drain (N polls)",50000,16231447
+"Dynamic array append (per item)",50000,24
+"Name search - hash index",50000,145
+"Name search - sequential scan (baseline)",50000,8494496
+"Index build - hash index (per form)",50000,448

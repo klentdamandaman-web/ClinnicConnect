@@ -1,0 +1,45 @@
+== Dynamic array (initial capacity 4)
+add F1 -> size=1 capacity=4 resizes=0
+add F2 -> size=2 capacity=4 resizes=0
+add F3 -> size=3 capacity=4 resizes=0
+add F4 -> size=4 capacity=4 resizes=0
+add F5 -> size=5 capacity=8 resizes=1
+== Heap offers: #1 Low, #2 High, #3 Moderate, #4 High, #5 Low, #6 Moderate
+offer #1 -> [#1L]
+offer #2 -> [#2H, #1L]
+offer #3 -> [#2H, #1L, #3M]
+offer #4 -> [#2H, #4H, #3M, #1L]
+offer #5 -> [#2H, #4H, #3M, #1L, #5L]
+offer #6 -> [#2H, #4H, #3M, #1L, #5L, #6M]
+== Heap polls
+poll -> #2 High   heap now [#4H, #6M, #3M, #1L, #5L]
+poll -> #4 High   heap now [#3M, #6M, #5L, #1L]
+poll -> #3 Moderate   heap now [#6M, #1L, #5L]
+poll -> #6 Moderate   heap now [#1L, #5L]
+poll -> #1 Low   heap now [#5L]
+poll -> #5 Low   heap now []
+== Hash search index: index the names of five forms
+add #1 'Ana Reyes' -> keys name:ana, name:reyes   (index keys now 2)
+add #2 'Ben Cruz' -> keys name:ben, name:cruz   (index keys now 4)
+add #3 'Liana Gomez' -> keys name:liana, name:gomez   (index keys now 6)
+add #4 'Carl Tan' -> keys name:carl, name:tan   (index keys now 8)
+add #5 'Dina Lim' -> keys name:dina, name:lim   (index keys now 10)
+== Hash search for 'ana' in Patient Name
+lookup key name:ana -> 1 form(s): #1 ; hash operations=1 ; 'Liana Gomez' is not returned because its key is name:liana
+search 'liana gomez' -> 1 form(s): #3 ; hash operations=4 (2 lookups, 1 insert into the membership table, 1 membership check)
+== Undo and redo with two linked stacks
+call #2 -> undo=[#2] (top first) redo=[] (top first)
+call #4 -> undo=[#4, #2] (top first) redo=[] (top first)
+undo -> #4 back to heap; undo=[#2] (top first) redo=[#4] (top first)
+redo -> #4 called again; undo=[#4, #2] (top first) redo=[] (top first)
+undo then a new call clears redo -> redo=[] (top first)
+== Hash collision
+hash(Aa)=2112 hash(BB)=2112 bucket=0,0 chain=2
+== Hash rehash (capacity 8): insert key1..key7
+put key1 -> size=1 capacity=8 load=0.125 rehashes=0
+put key2 -> size=2 capacity=8 load=0.250 rehashes=0
+put key3 -> size=3 capacity=8 load=0.375 rehashes=0
+put key4 -> size=4 capacity=8 load=0.500 rehashes=0
+put key5 -> size=5 capacity=8 load=0.625 rehashes=0
+put key6 -> size=6 capacity=8 load=0.750 rehashes=0
+put key7 -> size=7 capacity=16 load=0.438 rehashes=1

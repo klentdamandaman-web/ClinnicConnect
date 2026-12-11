@@ -1,0 +1,901 @@
+Operation,N,Trial,Nanoseconds
+"Form ID lookup - hash table",100,1,426
+"Form ID lookup - hash table",100,2,409
+"Form ID lookup - hash table",100,3,449
+"Form ID lookup - hash table",100,4,394
+"Form ID lookup - hash table",100,5,391
+"Form ID lookup - hash table",100,6,383
+"Form ID lookup - hash table",100,7,259
+"Form ID lookup - hash table",100,8,153
+"Form ID lookup - hash table",100,9,135
+"Form ID lookup - hash table",100,10,141
+"Form ID lookup - hash table",100,11,125
+"Form ID lookup - hash table",100,12,136
+"Form ID lookup - hash table",100,13,127
+"Form ID lookup - hash table",100,14,122
+"Form ID lookup - hash table",100,15,121
+"Form ID lookup - sequential scan (baseline)",100,1,9261
+"Form ID lookup - sequential scan (baseline)",100,2,9420
+"Form ID lookup - sequential scan (baseline)",100,3,5474
+"Form ID lookup - sequential scan (baseline)",100,4,4997
+"Form ID lookup - sequential scan (baseline)",100,5,4252
+"Form ID lookup - sequential scan (baseline)",100,6,4271
+"Form ID lookup - sequential scan (baseline)",100,7,4725
+"Form ID lookup - sequential scan (baseline)",100,8,4365
+"Form ID lookup - sequential scan (baseline)",100,9,4261
+"Form ID lookup - sequential scan (baseline)",100,10,4070
+"Form ID lookup - sequential scan (baseline)",100,11,4144
+"Form ID lookup - sequential scan (baseline)",100,12,4523
+"Form ID lookup - sequential scan (baseline)",100,13,4382
+"Form ID lookup - sequential scan (baseline)",100,14,4204
+"Form ID lookup - sequential scan (baseline)",100,15,4131
+"Next patient - heap poll+offer",100,1,381
+"Next patient - heap poll+offer",100,2,329
+"Next patient - heap poll+offer",100,3,258
+"Next patient - heap poll+offer",100,4,242
+"Next patient - heap poll+offer",100,5,256
+"Next patient - heap poll+offer",100,6,250
+"Next patient - heap poll+offer",100,7,251
+"Next patient - heap poll+offer",100,8,275
+"Next patient - heap poll+offer",100,9,209
+"Next patient - heap poll+offer",100,10,204
+"Next patient - heap poll+offer",100,11,217
+"Next patient - heap poll+offer",100,12,200
+"Next patient - heap poll+offer",100,13,214
+"Next patient - heap poll+offer",100,14,204
+"Next patient - heap poll+offer",100,15,197
+"Next patient - sequential scan (baseline)",100,1,5876
+"Next patient - sequential scan (baseline)",100,2,6602
+"Next patient - sequential scan (baseline)",100,3,6384
+"Next patient - sequential scan (baseline)",100,4,5896
+"Next patient - sequential scan (baseline)",100,5,6034
+"Next patient - sequential scan (baseline)",100,6,6107
+"Next patient - sequential scan (baseline)",100,7,6005
+"Next patient - sequential scan (baseline)",100,8,6429
+"Next patient - sequential scan (baseline)",100,9,7088
+"Next patient - sequential scan (baseline)",100,10,6034
+"Next patient - sequential scan (baseline)",100,11,6526
+"Next patient - sequential scan (baseline)",100,12,6152
+"Next patient - sequential scan (baseline)",100,13,6795
+"Next patient - sequential scan (baseline)",100,14,6417
+"Next patient - sequential scan (baseline)",100,15,6098
+"Heap insert (per item, build N)",100,1,201
+"Heap insert (per item, build N)",100,2,175
+"Heap insert (per item, build N)",100,3,219
+"Heap insert (per item, build N)",100,4,199
+"Heap insert (per item, build N)",100,5,218
+"Heap insert (per item, build N)",100,6,189
+"Heap insert (per item, build N)",100,7,203
+"Heap insert (per item, build N)",100,8,218
+"Heap insert (per item, build N)",100,9,181
+"Heap insert (per item, build N)",100,10,202
+"Heap insert (per item, build N)",100,11,188
+"Heap insert (per item, build N)",100,12,404
+"Heap insert (per item, build N)",100,13,215
+"Heap insert (per item, build N)",100,14,196
+"Heap insert (per item, build N)",100,15,190
+"Queue ordering - heap drain (N polls)",100,1,53484
+"Queue ordering - heap drain (N polls)",100,2,28990
+"Queue ordering - heap drain (N polls)",100,3,24125
+"Queue ordering - heap drain (N polls)",100,4,24595
+"Queue ordering - heap drain (N polls)",100,5,24132
+"Queue ordering - heap drain (N polls)",100,6,25676
+"Queue ordering - heap drain (N polls)",100,7,24056
+"Queue ordering - heap drain (N polls)",100,8,30548
+"Queue ordering - heap drain (N polls)",100,9,25299
+"Queue ordering - heap drain (N polls)",100,10,23291
+"Queue ordering - heap drain (N polls)",100,11,23486
+"Queue ordering - heap drain (N polls)",100,12,22965
+"Queue ordering - heap drain (N polls)",100,13,23319
+"Queue ordering - heap drain (N polls)",100,14,24850
+"Queue ordering - heap drain (N polls)",100,15,29441
+"Dynamic array append (per item)",100,1,196
+"Dynamic array append (per item)",100,2,140
+"Dynamic array append (per item)",100,3,119
+"Dynamic array append (per item)",100,4,122
+"Dynamic array append (per item)",100,5,138
+"Dynamic array append (per item)",100,6,132
+"Dynamic array append (per item)",100,7,138
+"Dynamic array append (per item)",100,8,148
+"Dynamic array append (per item)",100,9,144
+"Dynamic array append (per item)",100,10,120
+"Dynamic array append (per item)",100,11,121
+"Dynamic array append (per item)",100,12,139
+"Dynamic array append (per item)",100,13,131
+"Dynamic array append (per item)",100,14,124
+"Dynamic array append (per item)",100,15,146
+"Name search - hash index",100,1,5141
+"Name search - hash index",100,2,5746
+"Name search - hash index",100,3,767
+"Name search - hash index",100,4,713
+"Name search - hash index",100,5,691
+"Name search - hash index",100,6,716
+"Name search - hash index",100,7,694
+"Name search - hash index",100,8,664
+"Name search - hash index",100,9,670
+"Name search - hash index",100,10,811
+"Name search - hash index",100,11,881
+"Name search - hash index",100,12,629
+"Name search - hash index",100,13,619
+"Name search - hash index",100,14,586
+"Name search - hash index",100,15,607
+"Name search - sequential scan (baseline)",100,1,147826
+"Name search - sequential scan (baseline)",100,2,123319
+"Name search - sequential scan (baseline)",100,3,363679
+"Name search - sequential scan (baseline)",100,4,648688
+"Name search - sequential scan (baseline)",100,5,107690
+"Name search - sequential scan (baseline)",100,6,101654
+"Name search - sequential scan (baseline)",100,7,106380
+"Name search - sequential scan (baseline)",100,8,102217
+"Name search - sequential scan (baseline)",100,9,114040
+"Name search - sequential scan (baseline)",100,10,133025
+"Name search - sequential scan (baseline)",100,11,112350
+"Name search - sequential scan (baseline)",100,12,101646
+"Name search - sequential scan (baseline)",100,13,103759
+"Name search - sequential scan (baseline)",100,14,141327
+"Name search - sequential scan (baseline)",100,15,101678
+"Index build - hash index (per form)",100,1,674
+"Index build - hash index (per form)",100,2,811
+"Index build - hash index (per form)",100,3,687
+"Index build - hash index (per form)",100,4,633
+"Index build - hash index (per form)",100,5,651
+"Index build - hash index (per form)",100,6,656
+"Index build - hash index (per form)",100,7,1179
+"Index build - hash index (per form)",100,8,684
+"Index build - hash index (per form)",100,9,790
+"Index build - hash index (per form)",100,10,652
+"Index build - hash index (per form)",100,11,668
+"Index build - hash index (per form)",100,12,849
+"Index build - hash index (per form)",100,13,699
+"Index build - hash index (per form)",100,14,688
+"Index build - hash index (per form)",100,15,640
+"Form ID lookup - hash table",500,1,68
+"Form ID lookup - hash table",500,2,72
+"Form ID lookup - hash table",500,3,90
+"Form ID lookup - hash table",500,4,82
+"Form ID lookup - hash table",500,5,69
+"Form ID lookup - hash table",500,6,69
+"Form ID lookup - hash table",500,7,79
+"Form ID lookup - hash table",500,8,67
+"Form ID lookup - hash table",500,9,65
+"Form ID lookup - hash table",500,10,69
+"Form ID lookup - hash table",500,11,70
+"Form ID lookup - hash table",500,12,66
+"Form ID lookup - hash table",500,13,72
+"Form ID lookup - hash table",500,14,74
+"Form ID lookup - hash table",500,15,63
+"Form ID lookup - sequential scan (baseline)",500,1,5240
+"Form ID lookup - sequential scan (baseline)",500,2,46872
+"Form ID lookup - sequential scan (baseline)",500,3,5137
+"Form ID lookup - sequential scan (baseline)",500,4,5274
+"Form ID lookup - sequential scan (baseline)",500,5,5666
+"Form ID lookup - sequential scan (baseline)",500,6,5870
+"Form ID lookup - sequential scan (baseline)",500,7,5360
+"Form ID lookup - sequential scan (baseline)",500,8,5841
+"Form ID lookup - sequential scan (baseline)",500,9,5101
+"Form ID lookup - sequential scan (baseline)",500,10,5511
+"Form ID lookup - sequential scan (baseline)",500,11,4975
+"Form ID lookup - sequential scan (baseline)",500,12,5034
+"Form ID lookup - sequential scan (baseline)",500,13,5133
+"Form ID lookup - sequential scan (baseline)",500,14,5756
+"Form ID lookup - sequential scan (baseline)",500,15,4902
+"Next patient - heap poll+offer",500,1,154
+"Next patient - heap poll+offer",500,2,154
+"Next patient - heap poll+offer",500,3,150
+"Next patient - heap poll+offer",500,4,209
+"Next patient - heap poll+offer",500,5,205
+"Next patient - heap poll+offer",500,6,149
+"Next patient - heap poll+offer",500,7,171
+"Next patient - heap poll+offer",500,8,152
+"Next patient - heap poll+offer",500,9,150
+"Next patient - heap poll+offer",500,10,147
+"Next patient - heap poll+offer",500,11,152
+"Next patient - heap poll+offer",500,12,147
+"Next patient - heap poll+offer",500,13,145
+"Next patient - heap poll+offer",500,14,148
+"Next patient - heap poll+offer",500,15,160
+"Next patient - sequential scan (baseline)",500,1,8193
+"Next patient - sequential scan (baseline)",500,2,8186
+"Next patient - sequential scan (baseline)",500,3,7827
+"Next patient - sequential scan (baseline)",500,4,8132
+"Next patient - sequential scan (baseline)",500,5,7906
+"Next patient - sequential scan (baseline)",500,6,8416
+"Next patient - sequential scan (baseline)",500,7,7625
+"Next patient - sequential scan (baseline)",500,8,7592
+"Next patient - sequential scan (baseline)",500,9,8789
+"Next patient - sequential scan (baseline)",500,10,8295
+"Next patient - sequential scan (baseline)",500,11,8091
+"Next patient - sequential scan (baseline)",500,12,7603
+"Next patient - sequential scan (baseline)",500,13,8548
+"Next patient - sequential scan (baseline)",500,14,7623
+"Next patient - sequential scan (baseline)",500,15,7472
+"Heap insert (per item, build N)",500,1,62
+"Heap insert (per item, build N)",500,2,100
+"Heap insert (per item, build N)",500,3,64
+"Heap insert (per item, build N)",500,4,587
+"Heap insert (per item, build N)",500,5,46
+"Heap insert (per item, build N)",500,6,44
+"Heap insert (per item, build N)",500,7,43
+"Heap insert (per item, build N)",500,8,44
+"Heap insert (per item, build N)",500,9,44
+"Heap insert (per item, build N)",500,10,44
+"Heap insert (per item, build N)",500,11,48
+"Heap insert (per item, build N)",500,12,46
+"Heap insert (per item, build N)",500,13,41
+"Heap insert (per item, build N)",500,14,41
+"Heap insert (per item, build N)",500,15,44
+"Queue ordering - heap drain (N polls)",500,1,133618
+"Queue ordering - heap drain (N polls)",500,2,99167
+"Queue ordering - heap drain (N polls)",500,3,94389
+"Queue ordering - heap drain (N polls)",500,4,91744
+"Queue ordering - heap drain (N polls)",500,5,93758
+"Queue ordering - heap drain (N polls)",500,6,123518
+"Queue ordering - heap drain (N polls)",500,7,88749
+"Queue ordering - heap drain (N polls)",500,8,98100
+"Queue ordering - heap drain (N polls)",500,9,88145
+"Queue ordering - heap drain (N polls)",500,10,88512
+"Queue ordering - heap drain (N polls)",500,11,85615
+"Queue ordering - heap drain (N polls)",500,12,87406
+"Queue ordering - heap drain (N polls)",500,13,87245
+"Queue ordering - heap drain (N polls)",500,14,86519
+"Queue ordering - heap drain (N polls)",500,15,86641
+"Dynamic array append (per item)",500,1,19
+"Dynamic array append (per item)",500,2,22
+"Dynamic array append (per item)",500,3,18
+"Dynamic array append (per item)",500,4,21
+"Dynamic array append (per item)",500,5,17
+"Dynamic array append (per item)",500,6,19
+"Dynamic array append (per item)",500,7,2846
+"Dynamic array append (per item)",500,8,27
+"Dynamic array append (per item)",500,9,20
+"Dynamic array append (per item)",500,10,19
+"Dynamic array append (per item)",500,11,16
+"Dynamic array append (per item)",500,12,16
+"Dynamic array append (per item)",500,13,15
+"Dynamic array append (per item)",500,14,15
+"Dynamic array append (per item)",500,15,15
+"Name search - hash index",500,1,451
+"Name search - hash index",500,2,371
+"Name search - hash index",500,3,374
+"Name search - hash index",500,4,473
+"Name search - hash index",500,5,386
+"Name search - hash index",500,6,399
+"Name search - hash index",500,7,375
+"Name search - hash index",500,8,378
+"Name search - hash index",500,9,371
+"Name search - hash index",500,10,421
+"Name search - hash index",500,11,379
+"Name search - hash index",500,12,374
+"Name search - hash index",500,13,399
+"Name search - hash index",500,14,454
+"Name search - hash index",500,15,397
+"Name search - sequential scan (baseline)",500,1,1621407
+"Name search - sequential scan (baseline)",500,2,1630901
+"Name search - sequential scan (baseline)",500,3,1772451
+"Name search - sequential scan (baseline)",500,4,1812923
+"Name search - sequential scan (baseline)",500,5,1673933
+"Name search - sequential scan (baseline)",500,6,1746684
+"Name search - sequential scan (baseline)",500,7,1728848
+"Name search - sequential scan (baseline)",500,8,1758926
+"Name search - sequential scan (baseline)",500,9,1690941
+"Name search - sequential scan (baseline)",500,10,1758273
+"Name search - sequential scan (baseline)",500,11,1726109
+"Name search - sequential scan (baseline)",500,12,1714320
+"Name search - sequential scan (baseline)",500,13,1745156
+"Name search - sequential scan (baseline)",500,14,1562923
+"Name search - sequential scan (baseline)",500,15,1101052
+"Index build - hash index (per form)",500,1,1784
+"Index build - hash index (per form)",500,2,537
+"Index build - hash index (per form)",500,3,492
+"Index build - hash index (per form)",500,4,459
+"Index build - hash index (per form)",500,5,466
+"Index build - hash index (per form)",500,6,567
+"Index build - hash index (per form)",500,7,488
+"Index build - hash index (per form)",500,8,548
+"Index build - hash index (per form)",500,9,476
+"Index build - hash index (per form)",500,10,1429
+"Index build - hash index (per form)",500,11,423
+"Index build - hash index (per form)",500,12,379
+"Index build - hash index (per form)",500,13,506
+"Index build - hash index (per form)",500,14,380
+"Index build - hash index (per form)",500,15,383
+"Form ID lookup - hash table",1000,1,51
+"Form ID lookup - hash table",1000,2,57
+"Form ID lookup - hash table",1000,3,46
+"Form ID lookup - hash table",1000,4,45
+"Form ID lookup - hash table",1000,5,44
+"Form ID lookup - hash table",1000,6,45
+"Form ID lookup - hash table",1000,7,48
+"Form ID lookup - hash table",1000,8,45
+"Form ID lookup - hash table",1000,9,68
+"Form ID lookup - hash table",1000,10,47
+"Form ID lookup - hash table",1000,11,47
+"Form ID lookup - hash table",1000,12,43
+"Form ID lookup - hash table",1000,13,48
+"Form ID lookup - hash table",1000,14,39
+"Form ID lookup - hash table",1000,15,46
+"Form ID lookup - sequential scan (baseline)",1000,1,10807
+"Form ID lookup - sequential scan (baseline)",1000,2,10345
+"Form ID lookup - sequential scan (baseline)",1000,3,10946
+"Form ID lookup - sequential scan (baseline)",1000,4,11223
+"Form ID lookup - sequential scan (baseline)",1000,5,11315
+"Form ID lookup - sequential scan (baseline)",1000,6,10878
+"Form ID lookup - sequential scan (baseline)",1000,7,10357
+"Form ID lookup - sequential scan (baseline)",1000,8,10889
+"Form ID lookup - sequential scan (baseline)",1000,9,10326
+"Form ID lookup - sequential scan (baseline)",1000,10,11023
+"Form ID lookup - sequential scan (baseline)",1000,11,10346
+"Form ID lookup - sequential scan (baseline)",1000,12,10765
+"Form ID lookup - sequential scan (baseline)",1000,13,10925
+"Form ID lookup - sequential scan (baseline)",1000,14,10839
+"Form ID lookup - sequential scan (baseline)",1000,15,10395
+"Next patient - heap poll+offer",1000,1,240
+"Next patient - heap poll+offer",1000,2,288
+"Next patient - heap poll+offer",1000,3,252
+"Next patient - heap poll+offer",1000,4,260
+"Next patient - heap poll+offer",1000,5,251
+"Next patient - heap poll+offer",1000,6,252
+"Next patient - heap poll+offer",1000,7,250
+"Next patient - heap poll+offer",1000,8,222
+"Next patient - heap poll+offer",1000,9,251
+"Next patient - heap poll+offer",1000,10,246
+"Next patient - heap poll+offer",1000,11,245
+"Next patient - heap poll+offer",1000,12,254
+"Next patient - heap poll+offer",1000,13,250
+"Next patient - heap poll+offer",1000,14,255
+"Next patient - heap poll+offer",1000,15,258
+"Next patient - sequential scan (baseline)",1000,1,17171
+"Next patient - sequential scan (baseline)",1000,2,18120
+"Next patient - sequential scan (baseline)",1000,3,17215
+"Next patient - sequential scan (baseline)",1000,4,17431
+"Next patient - sequential scan (baseline)",1000,5,17899
+"Next patient - sequential scan (baseline)",1000,6,17022
+"Next patient - sequential scan (baseline)",1000,7,17202
+"Next patient - sequential scan (baseline)",1000,8,17317
+"Next patient - sequential scan (baseline)",1000,9,18023
+"Next patient - sequential scan (baseline)",1000,10,17410
+"Next patient - sequential scan (baseline)",1000,11,17033
+"Next patient - sequential scan (baseline)",1000,12,17072
+"Next patient - sequential scan (baseline)",1000,13,16966
+"Next patient - sequential scan (baseline)",1000,14,18500
+"Next patient - sequential scan (baseline)",1000,15,17262
+"Heap insert (per item, build N)",1000,1,56
+"Heap insert (per item, build N)",1000,2,56
+"Heap insert (per item, build N)",1000,3,81
+"Heap insert (per item, build N)",1000,4,56
+"Heap insert (per item, build N)",1000,5,54
+"Heap insert (per item, build N)",1000,6,53
+"Heap insert (per item, build N)",1000,7,56
+"Heap insert (per item, build N)",1000,8,771
+"Heap insert (per item, build N)",1000,9,69
+"Heap insert (per item, build N)",1000,10,57
+"Heap insert (per item, build N)",1000,11,55
+"Heap insert (per item, build N)",1000,12,56
+"Heap insert (per item, build N)",1000,13,55
+"Heap insert (per item, build N)",1000,14,55
+"Heap insert (per item, build N)",1000,15,65
+"Queue ordering - heap drain (N polls)",1000,1,246986
+"Queue ordering - heap drain (N polls)",1000,2,277349
+"Queue ordering - heap drain (N polls)",1000,3,241501
+"Queue ordering - heap drain (N polls)",1000,4,257069
+"Queue ordering - heap drain (N polls)",1000,5,254730
+"Queue ordering - heap drain (N polls)",1000,6,247650
+"Queue ordering - heap drain (N polls)",1000,7,242221
+"Queue ordering - heap drain (N polls)",1000,8,266564
+"Queue ordering - heap drain (N polls)",1000,9,255709
+"Queue ordering - heap drain (N polls)",1000,10,238290
+"Queue ordering - heap drain (N polls)",1000,11,270473
+"Queue ordering - heap drain (N polls)",1000,12,263189
+"Queue ordering - heap drain (N polls)",1000,13,253217
+"Queue ordering - heap drain (N polls)",1000,14,243281
+"Queue ordering - heap drain (N polls)",1000,15,238676
+"Dynamic array append (per item)",1000,1,22
+"Dynamic array append (per item)",1000,2,22
+"Dynamic array append (per item)",1000,3,25
+"Dynamic array append (per item)",1000,4,23
+"Dynamic array append (per item)",1000,5,47
+"Dynamic array append (per item)",1000,6,24
+"Dynamic array append (per item)",1000,7,23
+"Dynamic array append (per item)",1000,8,21
+"Dynamic array append (per item)",1000,9,22
+"Dynamic array append (per item)",1000,10,30
+"Dynamic array append (per item)",1000,11,23
+"Dynamic array append (per item)",1000,12,23
+"Dynamic array append (per item)",1000,13,22
+"Dynamic array append (per item)",1000,14,25
+"Dynamic array append (per item)",1000,15,29
+"Name search - hash index",1000,1,334
+"Name search - hash index",1000,2,367
+"Name search - hash index",1000,3,338
+"Name search - hash index",1000,4,339
+"Name search - hash index",1000,5,353
+"Name search - hash index",1000,6,367
+"Name search - hash index",1000,7,398
+"Name search - hash index",1000,8,203
+"Name search - hash index",1000,9,204
+"Name search - hash index",1000,10,250
+"Name search - hash index",1000,11,203
+"Name search - hash index",1000,12,208
+"Name search - hash index",1000,13,204
+"Name search - hash index",1000,14,207
+"Name search - hash index",1000,15,205
+"Name search - sequential scan (baseline)",1000,1,1076287
+"Name search - sequential scan (baseline)",1000,2,1062200
+"Name search - sequential scan (baseline)",1000,3,1040728
+"Name search - sequential scan (baseline)",1000,4,1060137
+"Name search - sequential scan (baseline)",1000,5,1061321
+"Name search - sequential scan (baseline)",1000,6,1046769
+"Name search - sequential scan (baseline)",1000,7,1044329
+"Name search - sequential scan (baseline)",1000,8,1091832
+"Name search - sequential scan (baseline)",1000,9,1078906
+"Name search - sequential scan (baseline)",1000,10,1072194
+"Name search - sequential scan (baseline)",1000,11,1022821
+"Name search - sequential scan (baseline)",1000,12,1043938
+"Name search - sequential scan (baseline)",1000,13,1083673
+"Name search - sequential scan (baseline)",1000,14,1065045
+"Name search - sequential scan (baseline)",1000,15,1048514
+"Index build - hash index (per form)",1000,1,435
+"Index build - hash index (per form)",1000,2,429
+"Index build - hash index (per form)",1000,3,403
+"Index build - hash index (per form)",1000,4,453
+"Index build - hash index (per form)",1000,5,405
+"Index build - hash index (per form)",1000,6,385
+"Index build - hash index (per form)",1000,7,437
+"Index build - hash index (per form)",1000,8,391
+"Index build - hash index (per form)",1000,9,442
+"Index build - hash index (per form)",1000,10,444
+"Index build - hash index (per form)",1000,11,389
+"Index build - hash index (per form)",1000,12,424
+"Index build - hash index (per form)",1000,13,406
+"Index build - hash index (per form)",1000,14,443
+"Index build - hash index (per form)",1000,15,394
+"Form ID lookup - hash table",5000,1,91
+"Form ID lookup - hash table",5000,2,41
+"Form ID lookup - hash table",5000,3,73
+"Form ID lookup - hash table",5000,4,47
+"Form ID lookup - hash table",5000,5,85
+"Form ID lookup - hash table",5000,6,45
+"Form ID lookup - hash table",5000,7,154
+"Form ID lookup - hash table",5000,8,40
+"Form ID lookup - hash table",5000,9,79
+"Form ID lookup - hash table",5000,10,40
+"Form ID lookup - hash table",5000,11,54
+"Form ID lookup - hash table",5000,12,85
+"Form ID lookup - hash table",5000,13,45
+"Form ID lookup - hash table",5000,14,87
+"Form ID lookup - hash table",5000,15,47
+"Form ID lookup - sequential scan (baseline)",5000,1,55087
+"Form ID lookup - sequential scan (baseline)",5000,2,55715
+"Form ID lookup - sequential scan (baseline)",5000,3,57765
+"Form ID lookup - sequential scan (baseline)",5000,4,54142
+"Form ID lookup - sequential scan (baseline)",5000,5,55120
+"Form ID lookup - sequential scan (baseline)",5000,6,54784
+"Form ID lookup - sequential scan (baseline)",5000,7,55325
+"Form ID lookup - sequential scan (baseline)",5000,8,53725
+"Form ID lookup - sequential scan (baseline)",5000,9,54772
+"Form ID lookup - sequential scan (baseline)",5000,10,54864
+"Form ID lookup - sequential scan (baseline)",5000,11,53431
+"Form ID lookup - sequential scan (baseline)",5000,12,55672
+"Form ID lookup - sequential scan (baseline)",5000,13,54545
+"Form ID lookup - sequential scan (baseline)",5000,14,54742
+"Form ID lookup - sequential scan (baseline)",5000,15,53755
+"Next patient - heap poll+offer",5000,1,367
+"Next patient - heap poll+offer",5000,2,368
+"Next patient - heap poll+offer",5000,3,371
+"Next patient - heap poll+offer",5000,4,772
+"Next patient - heap poll+offer",5000,5,405
+"Next patient - heap poll+offer",5000,6,348
+"Next patient - heap poll+offer",5000,7,341
+"Next patient - heap poll+offer",5000,8,371
+"Next patient - heap poll+offer",5000,9,410
+"Next patient - heap poll+offer",5000,10,378
+"Next patient - heap poll+offer",5000,11,380
+"Next patient - heap poll+offer",5000,12,346
+"Next patient - heap poll+offer",5000,13,365
+"Next patient - heap poll+offer",5000,14,377
+"Next patient - heap poll+offer",5000,15,1129
+"Next patient - sequential scan (baseline)",5000,1,95271
+"Next patient - sequential scan (baseline)",5000,2,94383
+"Next patient - sequential scan (baseline)",5000,3,93736
+"Next patient - sequential scan (baseline)",5000,4,95082
+"Next patient - sequential scan (baseline)",5000,5,93047
+"Next patient - sequential scan (baseline)",5000,6,94280
+"Next patient - sequential scan (baseline)",5000,7,94003
+"Next patient - sequential scan (baseline)",5000,8,93243
+"Next patient - sequential scan (baseline)",5000,9,94220
+"Next patient - sequential scan (baseline)",5000,10,94156
+"Next patient - sequential scan (baseline)",5000,11,94558
+"Next patient - sequential scan (baseline)",5000,12,94287
+"Next patient - sequential scan (baseline)",5000,13,93997
+"Next patient - sequential scan (baseline)",5000,14,93947
+"Next patient - sequential scan (baseline)",5000,15,95564
+"Heap insert (per item, build N)",5000,1,72
+"Heap insert (per item, build N)",5000,2,69
+"Heap insert (per item, build N)",5000,3,88
+"Heap insert (per item, build N)",5000,4,70
+"Heap insert (per item, build N)",5000,5,74
+"Heap insert (per item, build N)",5000,6,79
+"Heap insert (per item, build N)",5000,7,72
+"Heap insert (per item, build N)",5000,8,83
+"Heap insert (per item, build N)",5000,9,79
+"Heap insert (per item, build N)",5000,10,71
+"Heap insert (per item, build N)",5000,11,77
+"Heap insert (per item, build N)",5000,12,72
+"Heap insert (per item, build N)",5000,13,80
+"Heap insert (per item, build N)",5000,14,71
+"Heap insert (per item, build N)",5000,15,79
+"Queue ordering - heap drain (N polls)",5000,1,1665932
+"Queue ordering - heap drain (N polls)",5000,2,1689696
+"Queue ordering - heap drain (N polls)",5000,3,1593395
+"Queue ordering - heap drain (N polls)",5000,4,1711308
+"Queue ordering - heap drain (N polls)",5000,5,2689152
+"Queue ordering - heap drain (N polls)",5000,6,1636352
+"Queue ordering - heap drain (N polls)",5000,7,1563090
+"Queue ordering - heap drain (N polls)",5000,8,1604237
+"Queue ordering - heap drain (N polls)",5000,9,1556255
+"Queue ordering - heap drain (N polls)",5000,10,1604096
+"Queue ordering - heap drain (N polls)",5000,11,1620098
+"Queue ordering - heap drain (N polls)",5000,12,1534820
+"Queue ordering - heap drain (N polls)",5000,13,1568645
+"Queue ordering - heap drain (N polls)",5000,14,1643657
+"Queue ordering - heap drain (N polls)",5000,15,1572638
+"Dynamic array append (per item)",5000,1,29
+"Dynamic array append (per item)",5000,2,32
+"Dynamic array append (per item)",5000,3,28
+"Dynamic array append (per item)",5000,4,27
+"Dynamic array append (per item)",5000,5,32
+"Dynamic array append (per item)",5000,6,26
+"Dynamic array append (per item)",5000,7,26
+"Dynamic array append (per item)",5000,8,26
+"Dynamic array append (per item)",5000,9,31
+"Dynamic array append (per item)",5000,10,29
+"Dynamic array append (per item)",5000,11,26
+"Dynamic array append (per item)",5000,12,46
+"Dynamic array append (per item)",5000,13,26
+"Dynamic array append (per item)",5000,14,29
+"Dynamic array append (per item)",5000,15,26
+"Name search - hash index",5000,1,368
+"Name search - hash index",5000,2,334
+"Name search - hash index",5000,3,397
+"Name search - hash index",5000,4,505
+"Name search - hash index",5000,5,361
+"Name search - hash index",5000,6,330
+"Name search - hash index",5000,7,436
+"Name search - hash index",5000,8,375
+"Name search - hash index",5000,9,366
+"Name search - hash index",5000,10,366
+"Name search - hash index",5000,11,331
+"Name search - hash index",5000,12,364
+"Name search - hash index",5000,13,341
+"Name search - hash index",5000,14,365
+"Name search - hash index",5000,15,341
+"Name search - sequential scan (baseline)",5000,1,9279063
+"Name search - sequential scan (baseline)",5000,2,9259156
+"Name search - sequential scan (baseline)",5000,3,9241117
+"Name search - sequential scan (baseline)",5000,4,9086007
+"Name search - sequential scan (baseline)",5000,5,9212261
+"Name search - sequential scan (baseline)",5000,6,9332438
+"Name search - sequential scan (baseline)",5000,7,9188400
+"Name search - sequential scan (baseline)",5000,8,9289814
+"Name search - sequential scan (baseline)",5000,9,9425186
+"Name search - sequential scan (baseline)",5000,10,9079162
+"Name search - sequential scan (baseline)",5000,11,8959309
+"Name search - sequential scan (baseline)",5000,12,8870549
+"Name search - sequential scan (baseline)",5000,13,8664233
+"Name search - sequential scan (baseline)",5000,14,8558995
+"Name search - sequential scan (baseline)",5000,15,8136682
+"Index build - hash index (per form)",5000,1,391
+"Index build - hash index (per form)",5000,2,387
+"Index build - hash index (per form)",5000,3,394
+"Index build - hash index (per form)",5000,4,393
+"Index build - hash index (per form)",5000,5,388
+"Index build - hash index (per form)",5000,6,402
+"Index build - hash index (per form)",5000,7,384
+"Index build - hash index (per form)",5000,8,393
+"Index build - hash index (per form)",5000,9,397
+"Index build - hash index (per form)",5000,10,387
+"Index build - hash index (per form)",5000,11,384
+"Index build - hash index (per form)",5000,12,388
+"Index build - hash index (per form)",5000,13,376
+"Index build - hash index (per form)",5000,14,380
+"Index build - hash index (per form)",5000,15,378
+"Form ID lookup - hash table",10000,1,93
+"Form ID lookup - hash table",10000,2,28
+"Form ID lookup - hash table",10000,3,26
+"Form ID lookup - hash table",10000,4,26
+"Form ID lookup - hash table",10000,5,80
+"Form ID lookup - hash table",10000,6,28
+"Form ID lookup - hash table",10000,7,27
+"Form ID lookup - hash table",10000,8,26
+"Form ID lookup - hash table",10000,9,27
+"Form ID lookup - hash table",10000,10,86
+"Form ID lookup - hash table",10000,11,40
+"Form ID lookup - hash table",10000,12,27
+"Form ID lookup - hash table",10000,13,26
+"Form ID lookup - hash table",10000,14,91
+"Form ID lookup - hash table",10000,15,26
+"Form ID lookup - sequential scan (baseline)",10000,1,72510
+"Form ID lookup - sequential scan (baseline)",10000,2,77260
+"Form ID lookup - sequential scan (baseline)",10000,3,74634
+"Form ID lookup - sequential scan (baseline)",10000,4,72700
+"Form ID lookup - sequential scan (baseline)",10000,5,73564
+"Form ID lookup - sequential scan (baseline)",10000,6,100294
+"Form ID lookup - sequential scan (baseline)",10000,7,71222
+"Form ID lookup - sequential scan (baseline)",10000,8,74791
+"Form ID lookup - sequential scan (baseline)",10000,9,71402
+"Form ID lookup - sequential scan (baseline)",10000,10,72875
+"Form ID lookup - sequential scan (baseline)",10000,11,78428
+"Form ID lookup - sequential scan (baseline)",10000,12,78938
+"Form ID lookup - sequential scan (baseline)",10000,13,73926
+"Form ID lookup - sequential scan (baseline)",10000,14,73004
+"Form ID lookup - sequential scan (baseline)",10000,15,78991
+"Next patient - heap poll+offer",10000,1,287
+"Next patient - heap poll+offer",10000,2,657
+"Next patient - heap poll+offer",10000,3,311
+"Next patient - heap poll+offer",10000,4,313
+"Next patient - heap poll+offer",10000,5,309
+"Next patient - heap poll+offer",10000,6,305
+"Next patient - heap poll+offer",10000,7,301
+"Next patient - heap poll+offer",10000,8,307
+"Next patient - heap poll+offer",10000,9,306
+"Next patient - heap poll+offer",10000,10,300
+"Next patient - heap poll+offer",10000,11,305
+"Next patient - heap poll+offer",10000,12,305
+"Next patient - heap poll+offer",10000,13,304
+"Next patient - heap poll+offer",10000,14,304
+"Next patient - heap poll+offer",10000,15,302
+"Next patient - sequential scan (baseline)",10000,1,140126
+"Next patient - sequential scan (baseline)",10000,2,137773
+"Next patient - sequential scan (baseline)",10000,3,138721
+"Next patient - sequential scan (baseline)",10000,4,139152
+"Next patient - sequential scan (baseline)",10000,5,136630
+"Next patient - sequential scan (baseline)",10000,6,182751
+"Next patient - sequential scan (baseline)",10000,7,208297
+"Next patient - sequential scan (baseline)",10000,8,207066
+"Next patient - sequential scan (baseline)",10000,9,212539
+"Next patient - sequential scan (baseline)",10000,10,210177
+"Next patient - sequential scan (baseline)",10000,11,207331
+"Next patient - sequential scan (baseline)",10000,12,210681
+"Next patient - sequential scan (baseline)",10000,13,202282
+"Next patient - sequential scan (baseline)",10000,14,199524
+"Next patient - sequential scan (baseline)",10000,15,210250
+"Heap insert (per item, build N)",10000,1,76
+"Heap insert (per item, build N)",10000,2,77
+"Heap insert (per item, build N)",10000,3,69
+"Heap insert (per item, build N)",10000,4,80
+"Heap insert (per item, build N)",10000,5,74
+"Heap insert (per item, build N)",10000,6,77
+"Heap insert (per item, build N)",10000,7,72
+"Heap insert (per item, build N)",10000,8,72
+"Heap insert (per item, build N)",10000,9,80
+"Heap insert (per item, build N)",10000,10,76
+"Heap insert (per item, build N)",10000,11,73
+"Heap insert (per item, build N)",10000,12,72
+"Heap insert (per item, build N)",10000,13,74
+"Heap insert (per item, build N)",10000,14,75
+"Heap insert (per item, build N)",10000,15,78
+"Queue ordering - heap drain (N polls)",10000,1,3603935
+"Queue ordering - heap drain (N polls)",10000,2,3607805
+"Queue ordering - heap drain (N polls)",10000,3,3455852
+"Queue ordering - heap drain (N polls)",10000,4,3380309
+"Queue ordering - heap drain (N polls)",10000,5,3314913
+"Queue ordering - heap drain (N polls)",10000,6,3341596
+"Queue ordering - heap drain (N polls)",10000,7,3270657
+"Queue ordering - heap drain (N polls)",10000,8,3519735
+"Queue ordering - heap drain (N polls)",10000,9,3529972
+"Queue ordering - heap drain (N polls)",10000,10,3461089
+"Queue ordering - heap drain (N polls)",10000,11,3340324
+"Queue ordering - heap drain (N polls)",10000,12,3326727
+"Queue ordering - heap drain (N polls)",10000,13,3444863
+"Queue ordering - heap drain (N polls)",10000,14,3385422
+"Queue ordering - heap drain (N polls)",10000,15,2259512
+"Dynamic array append (per item)",10000,1,30
+"Dynamic array append (per item)",10000,2,29
+"Dynamic array append (per item)",10000,3,33
+"Dynamic array append (per item)",10000,4,29
+"Dynamic array append (per item)",10000,5,34
+"Dynamic array append (per item)",10000,6,32
+"Dynamic array append (per item)",10000,7,30
+"Dynamic array append (per item)",10000,8,27
+"Dynamic array append (per item)",10000,9,29
+"Dynamic array append (per item)",10000,10,29
+"Dynamic array append (per item)",10000,11,27
+"Dynamic array append (per item)",10000,12,27
+"Dynamic array append (per item)",10000,13,32
+"Dynamic array append (per item)",10000,14,28
+"Dynamic array append (per item)",10000,15,27
+"Name search - hash index",10000,1,412
+"Name search - hash index",10000,2,273
+"Name search - hash index",10000,3,344
+"Name search - hash index",10000,4,359
+"Name search - hash index",10000,5,298
+"Name search - hash index",10000,6,313
+"Name search - hash index",10000,7,371
+"Name search - hash index",10000,8,324
+"Name search - hash index",10000,9,282
+"Name search - hash index",10000,10,313
+"Name search - hash index",10000,11,356
+"Name search - hash index",10000,12,367
+"Name search - hash index",10000,13,260
+"Name search - hash index",10000,14,433
+"Name search - hash index",10000,15,346
+"Name search - sequential scan (baseline)",10000,1,4413525
+"Name search - sequential scan (baseline)",10000,2,4375538
+"Name search - sequential scan (baseline)",10000,3,4389956
+"Name search - sequential scan (baseline)",10000,4,4441909
+"Name search - sequential scan (baseline)",10000,5,4472208
+"Name search - sequential scan (baseline)",10000,6,4391466
+"Name search - sequential scan (baseline)",10000,7,4510024
+"Name search - sequential scan (baseline)",10000,8,4448830
+"Name search - sequential scan (baseline)",10000,9,4451060
+"Name search - sequential scan (baseline)",10000,10,4587457
+"Name search - sequential scan (baseline)",10000,11,4541252
+"Name search - sequential scan (baseline)",10000,12,4531243
+"Name search - sequential scan (baseline)",10000,13,4389270
+"Name search - sequential scan (baseline)",10000,14,4449607
+"Name search - sequential scan (baseline)",10000,15,4490090
+"Index build - hash index (per form)",10000,1,211
+"Index build - hash index (per form)",10000,2,209
+"Index build - hash index (per form)",10000,3,215
+"Index build - hash index (per form)",10000,4,239
+"Index build - hash index (per form)",10000,5,213
+"Index build - hash index (per form)",10000,6,210
+"Index build - hash index (per form)",10000,7,214
+"Index build - hash index (per form)",10000,8,213
+"Index build - hash index (per form)",10000,9,211
+"Index build - hash index (per form)",10000,10,214
+"Index build - hash index (per form)",10000,11,210
+"Index build - hash index (per form)",10000,12,227
+"Index build - hash index (per form)",10000,13,208
+"Index build - hash index (per form)",10000,14,214
+"Index build - hash index (per form)",10000,15,207
+"Form ID lookup - hash table",50000,1,65
+"Form ID lookup - hash table",50000,2,60
+"Form ID lookup - hash table",50000,3,60
+"Form ID lookup - hash table",50000,4,56
+"Form ID lookup - hash table",50000,5,55
+"Form ID lookup - hash table",50000,6,56
+"Form ID lookup - hash table",50000,7,67
+"Form ID lookup - hash table",50000,8,71
+"Form ID lookup - hash table",50000,9,66
+"Form ID lookup - hash table",50000,10,60
+"Form ID lookup - hash table",50000,11,56
+"Form ID lookup - hash table",50000,12,58
+"Form ID lookup - hash table",50000,13,60
+"Form ID lookup - hash table",50000,14,67
+"Form ID lookup - hash table",50000,15,62
+"Form ID lookup - sequential scan (baseline)",50000,1,498453
+"Form ID lookup - sequential scan (baseline)",50000,2,493172
+"Form ID lookup - sequential scan (baseline)",50000,3,502579
+"Form ID lookup - sequential scan (baseline)",50000,4,492939
+"Form ID lookup - sequential scan (baseline)",50000,5,501107
+"Form ID lookup - sequential scan (baseline)",50000,6,495369
+"Form ID lookup - sequential scan (baseline)",50000,7,507555
+"Form ID lookup - sequential scan (baseline)",50000,8,495795
+"Form ID lookup - sequential scan (baseline)",50000,9,502190
+"Form ID lookup - sequential scan (baseline)",50000,10,492773
+"Form ID lookup - sequential scan (baseline)",50000,11,508467
+"Form ID lookup - sequential scan (baseline)",50000,12,497090
+"Form ID lookup - sequential scan (baseline)",50000,13,514297
+"Form ID lookup - sequential scan (baseline)",50000,14,500184
+"Form ID lookup - sequential scan (baseline)",50000,15,505884
+"Next patient - heap poll+offer",50000,1,224
+"Next patient - heap poll+offer",50000,2,229
+"Next patient - heap poll+offer",50000,3,213
+"Next patient - heap poll+offer",50000,4,241
+"Next patient - heap poll+offer",50000,5,222
+"Next patient - heap poll+offer",50000,6,218
+"Next patient - heap poll+offer",50000,7,150
+"Next patient - heap poll+offer",50000,8,150
+"Next patient - heap poll+offer",50000,9,152
+"Next patient - heap poll+offer",50000,10,155
+"Next patient - heap poll+offer",50000,11,158
+"Next patient - heap poll+offer",50000,12,156
+"Next patient - heap poll+offer",50000,13,160
+"Next patient - heap poll+offer",50000,14,157
+"Next patient - heap poll+offer",50000,15,158
+"Next patient - sequential scan (baseline)",50000,1,1037161
+"Next patient - sequential scan (baseline)",50000,2,1046231
+"Next patient - sequential scan (baseline)",50000,3,1029069
+"Next patient - sequential scan (baseline)",50000,4,1025989
+"Next patient - sequential scan (baseline)",50000,5,1032442
+"Next patient - sequential scan (baseline)",50000,6,1031579
+"Next patient - sequential scan (baseline)",50000,7,1038460
+"Next patient - sequential scan (baseline)",50000,8,1040831
+"Next patient - sequential scan (baseline)",50000,9,1053112
+"Next patient - sequential scan (baseline)",50000,10,1049614
+"Next patient - sequential scan (baseline)",50000,11,1051633
+"Next patient - sequential scan (baseline)",50000,12,1051204
+"Next patient - sequential scan (baseline)",50000,13,1053779
+"Next patient - sequential scan (baseline)",50000,14,1074444
+"Next patient - sequential scan (baseline)",50000,15,1042015
+"Heap insert (per item, build N)",50000,1,66
+"Heap insert (per item, build N)",50000,2,65
+"Heap insert (per item, build N)",50000,3,65
+"Heap insert (per item, build N)",50000,4,66
+"Heap insert (per item, build N)",50000,5,65
+"Heap insert (per item, build N)",50000,6,64
+"Heap insert (per item, build N)",50000,7,65
+"Heap insert (per item, build N)",50000,8,66
+"Heap insert (per item, build N)",50000,9,65
+"Heap insert (per item, build N)",50000,10,66
+"Heap insert (per item, build N)",50000,11,66
+"Heap insert (per item, build N)",50000,12,65
+"Heap insert (per item, build N)",50000,13,65
+"Heap insert (per item, build N)",50000,14,65
+"Heap insert (per item, build N)",50000,15,86
+"Queue ordering - heap drain (N polls)",50000,1,16832384
+"Queue ordering - heap drain (N polls)",50000,2,16732966
+"Queue ordering - heap drain (N polls)",50000,3,16455731
+"Queue ordering - heap drain (N polls)",50000,4,16632809
+"Queue ordering - heap drain (N polls)",50000,5,16231447
+"Queue ordering - heap drain (N polls)",50000,6,16166735
+"Queue ordering - heap drain (N polls)",50000,7,16259380
+"Queue ordering - heap drain (N polls)",50000,8,16243621
+"Queue ordering - heap drain (N polls)",50000,9,16005972
+"Queue ordering - heap drain (N polls)",50000,10,15840345
+"Queue ordering - heap drain (N polls)",50000,11,15658267
+"Queue ordering - heap drain (N polls)",50000,12,15692329
+"Queue ordering - heap drain (N polls)",50000,13,16304703
+"Queue ordering - heap drain (N polls)",50000,14,15997762
+"Queue ordering - heap drain (N polls)",50000,15,16047596
+"Dynamic array append (per item)",50000,1,30
+"Dynamic array append (per item)",50000,2,30
+"Dynamic array append (per item)",50000,3,29
+"Dynamic array append (per item)",50000,4,27
+"Dynamic array append (per item)",50000,5,25
+"Dynamic array append (per item)",50000,6,24
+"Dynamic array append (per item)",50000,7,23
+"Dynamic array append (per item)",50000,8,24
+"Dynamic array append (per item)",50000,9,23
+"Dynamic array append (per item)",50000,10,23
+"Dynamic array append (per item)",50000,11,23
+"Dynamic array append (per item)",50000,12,24
+"Dynamic array append (per item)",50000,13,23
+"Dynamic array append (per item)",50000,14,23
+"Dynamic array append (per item)",50000,15,23
+"Name search - hash index",50000,1,157
+"Name search - hash index",50000,2,145
+"Name search - hash index",50000,3,142
+"Name search - hash index",50000,4,145
+"Name search - hash index",50000,5,142
+"Name search - hash index",50000,6,132
+"Name search - hash index",50000,7,171
+"Name search - hash index",50000,8,177
+"Name search - hash index",50000,9,1216
+"Name search - hash index",50000,10,210
+"Name search - hash index",50000,11,145
+"Name search - hash index",50000,12,141
+"Name search - hash index",50000,13,143
+"Name search - hash index",50000,14,148
+"Name search - hash index",50000,15,140
+"Name search - sequential scan (baseline)",50000,1,9199516
+"Name search - sequential scan (baseline)",50000,2,9100729
+"Name search - sequential scan (baseline)",50000,3,9173610
+"Name search - sequential scan (baseline)",50000,4,9010426
+"Name search - sequential scan (baseline)",50000,5,8998292
+"Name search - sequential scan (baseline)",50000,6,8439562
+"Name search - sequential scan (baseline)",50000,7,8494496
+"Name search - sequential scan (baseline)",50000,8,8946267
+"Name search - sequential scan (baseline)",50000,9,8910401
+"Name search - sequential scan (baseline)",50000,10,7392737
+"Name search - sequential scan (baseline)",50000,11,3750326
+"Name search - sequential scan (baseline)",50000,12,3721345
+"Name search - sequential scan (baseline)",50000,13,3729377
+"Name search - sequential scan (baseline)",50000,14,3710848
+"Name search - sequential scan (baseline)",50000,15,3742537
+"Index build - hash index (per form)",50000,1,263
+"Index build - hash index (per form)",50000,2,753
+"Index build - hash index (per form)",50000,3,484
+"Index build - hash index (per form)",50000,4,448
+"Index build - hash index (per form)",50000,5,733
+"Index build - hash index (per form)",50000,6,261
+"Index build - hash index (per form)",50000,7,432
+"Index build - hash index (per form)",50000,8,845
+"Index build - hash index (per form)",50000,9,276
+"Index build - hash index (per form)",50000,10,253
+"Index build - hash index (per form)",50000,11,247
+"Index build - hash index (per form)",50000,12,1527
+"Index build - hash index (per form)",50000,13,459
+"Index build - hash index (per form)",50000,14,406
+"Index build - hash index (per form)",50000,15,458

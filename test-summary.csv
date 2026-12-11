@@ -1,0 +1,9 @@
+Type,Unit,Service,Web,Total,Passed
+Normal,4,14,2,20,20
+Invalid,7,17,5,29,29
+Boundary,9,7,0,16,16
+Operation,25,20,3,48,48
+Integration,0,2,5,7,7
+Term Prelim,30,30
+Term Midterm,8,8
+Term Final,82,82
